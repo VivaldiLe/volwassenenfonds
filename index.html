@@ -485,6 +485,26 @@
       font-weight:750;
       background:rgba(255,255,255,.45);
     }
+    .support-features{
+      list-style:none;
+      padding:0;
+      margin:18px 0 0;
+      display:grid;
+      gap:8px;
+    }
+    .support-features li{
+      position:relative;
+      padding-left:22px;
+      color:var(--muted);
+      font-size:.86rem;
+      line-height:1.42;
+    }
+    .support-features li:before{
+      content:"↗";
+      position:absolute;
+      left:0;
+      color:var(--ink);
+    }
     .monthly-support-price{
       text-align:right;
       white-space:nowrap;
@@ -986,12 +1006,12 @@
       <div class="wrap">
         <div class="monthly-support-card reveal">
           <div class="monthly-support-copy">
-            <div class="eyebrow">Flexibele trajecten</div>
+            <div class="eyebrow">Individuele begeleiding</div>
             <h3>Voor muzikanten én voor wie nog nooit heeft gespeeld.</h3>
             <p>
-              Kies een traject van 1, 2, 3, 4 maanden of langer. De inhoud wordt afgestemd op jouw niveau,
-              tempo en doel — van een eerste kennismaking met piano tot gerichte begeleiding van repertoire,
-              techniek, improvisatie, compositie of een creatief project.
+              Een persoonlijk traject rond jouw eigen muzikale doel. We starten met het formuleren van een concrete
+              persoonlijke doelstelling en bouwen daar stap voor stap naartoe met individuele lessen van 1 uur,
+              opdrachten voor thuis en aanvullende videomaterialen tussen de lessen.
             </p>
             <div class="course-lengths" aria-label="Mogelijke looptijden">
               <span>1 maand</span>
@@ -1000,6 +1020,11 @@
               <span>4 maanden</span>
               <span>of langer</span>
             </div>
+            <ul class="support-features">
+              <li><strong>Individuele lessen van 1 uur</strong></li>
+              <li><strong>Persoonlijke doelstelling</strong> aan het begin van het traject</li>
+              <li><strong>Aanvullende videomaterialen</strong> voor oefening en verdieping</li>
+            </ul>
           </div>
           <div class="monthly-support-price">
             <strong>€300</strong>
@@ -1067,7 +1092,7 @@
                   <option>Full VIDEO — €850 / 16 weken · 4 maanden</option>
                   <option>Atelier LIVE — €1.250 / 24 weken · 6 maanden</option>
                   <option>Atelier VIDEO — €1.250 / 24 weken · 6 maanden</option>
-                  <option>Flexibel traject — €300 per maand (excl. reiskosten)</option>
+                  <option>Individuele begeleiding — €300 per maand (1 uur les + video, excl. reiskosten)</option>
                   <option>Ik weet het nog niet</option>
                 </select>
               </div>
