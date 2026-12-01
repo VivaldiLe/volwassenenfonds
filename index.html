@@ -302,7 +302,8 @@
     .identity strong{font-family:var(--serif);font-size:1.45rem;font-weight:400;color:#fff}
 
     /* PACKAGES */
-    .packages-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:50px}
+    #trajecten.section{padding:82px 0}
+    .packages-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:34px}
     .packages-head p{max-width:440px;margin-bottom:0}
     .pricing{
       display:grid;
@@ -313,8 +314,8 @@
       position:relative;
       display:flex;
       flex-direction:column;
-      min-height:520px;
-      padding:30px;
+      min-height:445px;
+      padding:24px;
       border-radius:var(--radius);
       border:1px solid var(--line);
       background:rgba(255,255,255,.46);
@@ -357,13 +358,13 @@
       font-family:var(--serif);
       font-size:4.4rem;
       line-height:1;
-      margin:28px 0 6px;
+      margin:20px 0 4px;
       letter-spacing:-.05em;
     }
-    .duration{font-size:.9rem;color:var(--muted);margin-bottom:24px}
-    .price-card h3{font-size:2.1rem;margin-bottom:14px}
-    .package-intro{color:var(--muted);font-size:.92rem;line-height:1.45;margin:0 0 22px}
-    .features{padding:0;margin:0 0 28px;list-style:none;display:grid;gap:11px}
+    .duration{font-size:.88rem;color:var(--muted);margin-bottom:16px}
+    .price-card h3{font-size:2rem;margin-bottom:10px}
+    .package-intro{color:var(--muted);font-size:.9rem;line-height:1.4;margin:0 0 15px}
+    .features{padding:0;margin:0 0 20px;list-style:none;display:grid;gap:8px}
     .features li{
       display:grid;
       grid-template-columns:17px minmax(0,1fr);
@@ -373,6 +374,7 @@
       line-height:1.42;
     }
     .features li:before{content:"↗";color:var(--ink)}
+    .features li.video-line{white-space:nowrap;font-size:.84rem;letter-spacing:-.01em}
     .price-card .btn{margin-top:auto;align-self:flex-start}
 
     /* SCHOOL */
@@ -512,6 +514,7 @@
         font-size:.82rem;
         line-height:1.32;
       }
+      .features li.video-line{white-space:normal;font-size:.8rem}
       .features li:before{
         font-size:.78rem;
       }
@@ -731,7 +734,7 @@
             <p class="package-intro">Een compacte kennismaking met de Neuro Piano-methode.</p>
             <ul class="features">
               <li><strong>6 persoonlijke lessen van 40 minuten</strong></li>
-              <li><strong>40 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li class="video-line"><strong>40 korte online video's</strong> · ma–vr</li>
               <li>Focus op techniek, harmonie, improvisatie en jouw eigen muzikale smaak</li>
             </ul>
             <a class="btn dark" href="#aanmelden">Kies Start</a>
@@ -740,12 +743,12 @@
           <article class="price-card reveal">
             <span class="tag">Volledig traject</span>
             <div class="price">€850</div>
-            <div class="duration">16 weken</div>
+            <div class="duration">4 maanden</div>
             <h3>Full</h3>
             <p class="package-intro">Voor structurele ontwikkeling met intensieve persoonlijke begeleiding.</p>
             <ul class="features">
               <li><strong>16 persoonlijke lessen van 40 minuten</strong></li>
-              <li><strong>80 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li class="video-line"><strong>80 korte online video's</strong> · ma–vr</li>
               <li>Doorlopende ontwikkeling van harmonie, repertoire, improvisatie en eigen werk</li>
             </ul>
             <a class="btn light" href="#aanmelden">Kies Full</a>
@@ -759,7 +762,7 @@
             <p class="package-intro">Het meest complete traject voor een eigen muzikale taal en artistieke verdieping.</p>
             <ul class="features">
               <li><strong>24 persoonlijke lessen van 40 minuten</strong></li>
-              <li><strong>120 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li class="video-line"><strong>120 korte online video's</strong> · ma–vr</li>
               <li>Verdieping in stijl, improvisatie en compositie met ontwikkeling van eigen werk</li>
             </ul>
             <a class="btn light" href="#aanmelden">Kies Atelier</a>
@@ -865,7 +868,7 @@
                 <select id="package" name="package">
                   <option>Ik wil eerst een proefles</option>
                   <option>Start — €350 / 8 weken</option>
-                  <option>Full — €850 / 16 weken</option>
+                  <option>Full — €850 / 4 maanden</option>
                   <option>Atelier — €1.450 / 24 weken</option>
                   <option>Ik weet het nog niet</option>
                 </select>
