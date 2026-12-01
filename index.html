@@ -303,14 +303,22 @@
 
     /* PACKAGES */
     .packages-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:50px}
-    .packages-head p{max-width:420px;margin-bottom:0}
+    .packages-head p{max-width:440px;margin-bottom:0}
     .pricing{
-      display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:16px;
     }
     .price-card{
-      position:relative;display:flex;flex-direction:column;min-height:560px;
-      padding:30px;border-radius:var(--radius);border:1px solid var(--line);
-      background:rgba(255,255,255,.46);overflow:hidden;
+      position:relative;
+      display:flex;
+      flex-direction:column;
+      min-height:520px;
+      padding:30px;
+      border-radius:var(--radius);
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.46);
+      overflow:hidden;
       transition:.28s ease;
     }
     .price-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
@@ -319,161 +327,51 @@
         radial-gradient(circle at 90% 4%,rgba(197,181,215,.48),transparent 28%),
         rgba(255,255,255,.56);
     }
-    .price-card.annual{
-      grid-column:1/-1;
-      min-height:auto;
-      padding:24px 28px;
-      background:rgba(255,255,255,.52);
-    }
-    .price-card.annual:after{display:none}
-    .price-card.annual .tag{font-size:0}
-    .price-card.annual .tag:after{content:"Jaarprogramma";font-size:.7rem}
-    .price-card.annual .price{
-      display:flex;
-      align-items:center;
-      gap:14px;
-      margin:18px 0 5px;
-    }
-    .price-card.annual .price:after{
-      content:"10% KORTING";
-      font-family:var(--sans);
-      font-size:.72rem;
-      font-weight:850;
-      letter-spacing:.08em;
-      padding:7px 10px;
-      border:1px solid var(--ink);
-      border-radius:999px;
-      white-space:nowrap;
-    }
-    .price-card.annual .duration{margin-bottom:14px}
-    .price-card.annual h3{margin-bottom:14px}
-    .price-card.annual .features{
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      column-gap:34px;
-      row-gap:8px;
-      margin-bottom:20px;
-    }
-    .price-card.annual .features li{
-      display:block;
-      position:relative;
-      min-width:0;
-      padding-left:24px;
-      font-size:.88rem;
-      line-height:1.35;
-    }
-    .price-card.annual .features li:before{
-      position:absolute;
-      left:0;
-      top:0;
-    }
-
-    .price-card.coaching{
-      grid-column:1/-1;
-      min-height:auto;
-      padding:28px;
-      border:2px solid #e37a22;
+    .price-card.atelier{
       background:
-        linear-gradient(135deg,rgba(255,255,255,.64),rgba(255,248,241,.72));
-      box-shadow:0 18px 52px rgba(178,92,24,.08);
-    }
-    .price-card.coaching:after{display:none}
-    .price-card.coaching .tag{
-      border-color:rgba(227,122,34,.55);
-      color:#a95313;
-      background:rgba(255,247,238,.72);
-    }
-    .coaching-head{
-      display:grid;
-      grid-template-columns:1.05fr .95fr;
-      gap:32px;
-      align-items:end;
-      margin:18px 0 20px;
-    }
-    .coaching-head h3{
-      font-size:2.45rem;
-      margin:0 0 8px;
-    }
-    .coaching-head p{
-      margin:0;
-      color:var(--muted);
-      max-width:560px;
-    }
-    .coaching-prices{
-      display:grid;
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:10px;
-    }
-    .coaching-rate{
-      padding:15px 16px;
-      border:1px solid rgba(227,122,34,.30);
-      border-radius:18px;
-      background:rgba(255,255,255,.48);
-    }
-    .coaching-rate strong{
-      display:block;
-      font-family:var(--serif);
-      font-weight:400;
-      font-size:2rem;
-      line-height:1;
-      margin-bottom:5px;
-    }
-    .coaching-rate span{
-      display:block;
-      color:var(--muted);
-      font-size:.82rem;
-      line-height:1.35;
-    }
-    .price-card.coaching .features{
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      column-gap:34px;
-      row-gap:8px;
-      margin-bottom:20px;
-    }
-    .price-card.coaching .features li{
-      display:block;
-      position:relative;
-      min-width:0;
-      padding-left:24px;
-      font-size:.9rem;
-      line-height:1.4;
-    }
-    .price-card.coaching .features li:before{
-      position:absolute;
-      left:0;
-      top:0;
-      color:#c7681f;
-    }
-    .price-card.coaching .btn{
-      border-color:#d56d1d;
-    }
-    @media (max-width:920px){
-      .price-card.coaching{grid-column:auto}
-      .coaching-head{grid-template-columns:1fr;gap:18px}
-      .price-card.coaching .features{grid-template-columns:1fr}
-    }
-    @media (max-width:620px){
-      .price-card.coaching{padding:20px 18px}
-      .coaching-head{margin:14px 0 16px}
-      .coaching-head h3{font-size:1.9rem}
-      .coaching-prices{grid-template-columns:1fr}
-      .coaching-rate strong{font-size:1.7rem}
-      .price-card.coaching .features{gap:7px;margin-bottom:18px}
-      .price-card.coaching .features li{font-size:.8rem;line-height:1.34;padding-left:20px}
+        radial-gradient(circle at 92% 6%,rgba(190,214,220,.46),transparent 30%),
+        rgba(255,255,255,.54);
     }
     .price-card:after{
-      content:"";position:absolute;right:-60px;bottom:-70px;
-      width:180px;height:180px;border:1px solid rgba(32,29,38,.13);
+      content:"";
+      position:absolute;
+      right:-60px;
+      bottom:-70px;
+      width:180px;
+      height:180px;
+      border:1px solid rgba(32,29,38,.13);
       transform:rotate(22deg);
+      pointer-events:none;
     }
     .tag{
-      align-self:flex-start;padding:7px 11px;border:1px solid var(--line);border-radius:999px;
-      font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800
+      align-self:flex-start;
+      padding:7px 11px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.7rem;
+      text-transform:uppercase;
+      letter-spacing:.13em;
+      font-weight:800;
     }
-    .price{font-family:var(--serif);font-size:4.4rem;line-height:1;margin:28px 0 6px;letter-spacing:-.05em}
-    .duration{font-size:.9rem;color:var(--muted);margin-bottom:28px}
-    .price-card h3{font-size:2.1rem;margin-bottom:16px}
-    .features{padding:0;margin:0 0 32px;list-style:none;display:grid;gap:12px}
-    .features li{display:grid;grid-template-columns:17px 1fr;gap:10px;color:var(--muted);font-size:.92rem}
+    .price{
+      font-family:var(--serif);
+      font-size:4.4rem;
+      line-height:1;
+      margin:28px 0 6px;
+      letter-spacing:-.05em;
+    }
+    .duration{font-size:.9rem;color:var(--muted);margin-bottom:24px}
+    .price-card h3{font-size:2.1rem;margin-bottom:14px}
+    .package-intro{color:var(--muted);font-size:.92rem;line-height:1.45;margin:0 0 22px}
+    .features{padding:0;margin:0 0 28px;list-style:none;display:grid;gap:11px}
+    .features li{
+      display:grid;
+      grid-template-columns:17px minmax(0,1fr);
+      gap:10px;
+      color:var(--muted);
+      font-size:.92rem;
+      line-height:1.42;
+    }
     .features li:before{content:"↗";color:var(--ink)}
     .price-card .btn{margin-top:auto;align-self:flex-start}
 
@@ -562,8 +460,6 @@
       .method-card{position:relative;top:0;min-height:520px}
       .pricing{grid-template-columns:1fr}
       .price-card{min-height:auto}
-      .price-card.annual{grid-column:auto}
-      .price-card.annual .features{grid-template-columns:1fr}
       .packages-head{display:block}
       .packages-head p{margin-top:12px}
       .bio-card{border-left:0;border-top:1px solid var(--line);padding:30px 0 0}
@@ -616,18 +512,9 @@
         font-size:.82rem;
         line-height:1.32;
       }
-      .features li > span{
-        min-width:0;
-        white-space:nowrap;
-      }
       .features li:before{
         font-size:.78rem;
       }
-      .price-card.annual{padding:20px 18px}
-      .price-card.annual .price{gap:10px;flex-wrap:wrap;margin-top:14px}
-      .price-card.annual .price:after{font-size:.64rem;padding:6px 8px}
-      .price-card.annual .features{gap:7px;margin-bottom:18px}
-      .price-card.annual .features li{font-size:.8rem;line-height:1.32;padding-left:20px}
       .price-card .btn{
         min-height:44px;
         padding:0 17px;
@@ -827,125 +714,55 @@
       <div class="wrap">
         <div class="packages-head">
           <div class="reveal">
-            <div class="eyebrow">Vijf trajecten</div>
+            <div class="eyebrow">Drie trajecten</div>
             <h2>Kies je tempo.</h2>
           </div>
           <p class="body-lg reveal">
-            Elk traject vertrekt vanuit jouw niveau, smaak en muzikale doel.
-            De inhoud groeit mee met wat je onderweg ontdekt.
+            Elk traject combineert persoonlijke lessen van 40 minuten met korte oefenvideo's voor regelmatige praktijk thuis.
           </p>
         </div>
 
         <div class="pricing">
           <article class="price-card featured reveal">
-            <span class="tag">Ideaal als eerste traject</span>
-            <div class="price">€450</div>
+            <span class="tag">Proeftraject</span>
+            <div class="price">€350</div>
             <div class="duration">8 weken</div>
             <h3>Start</h3>
+            <p class="package-intro">Een compacte kennismaking met de Neuro Piano-methode.</p>
             <ul class="features">
-              <li><span><strong>8 lesuren</strong> — 1 uur per week</span></li>
-              <li><strong>3 introductievideo's</strong></li>
-              <li><strong>4 ondersteunende video's</strong> voor thuis</li>
-              <li>Basis van harmonie, intervallen, toonladders en akkoorden</li>
-              <li>Begrijpen hoe harmonie is opgebouwd en hoe je ermee kunt spelen</li>
-              <li>Werken vanuit 1 gekozen muzikale stijl</li>
-              <li>Eerste eigen akkoordcombinaties en improvisaties</li>
-              <li>Een eigen korte compositie opbouwen</li>
-              <li>Persoonlijke oefeningen voor thuis</li>
-              <li>Persoonlijke begeleiding — docent komt aan huis</li>
+              <li><strong>6 persoonlijke lessen van 40 minuten</strong></li>
+              <li><strong>40 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li>Focus op techniek, harmonie, improvisatie en jouw eigen muzikale smaak</li>
             </ul>
             <a class="btn dark" href="#aanmelden">Kies Start</a>
           </article>
 
           <article class="price-card reveal">
-            <span class="tag">Verdieping</span>
+            <span class="tag">Volledig traject</span>
             <div class="price">€850</div>
-            <div class="duration">14 weken</div>
-            <h3>Explore</h3>
+            <div class="duration">16 weken</div>
+            <h3>Full</h3>
+            <p class="package-intro">Voor structurele ontwikkeling met intensieve persoonlijke begeleiding.</p>
             <ul class="features">
-              <li><span><strong>14 lesuren</strong> — 1 uur per week</span></li>
-              <li><strong>2 introductievideo's</strong></li>
-              <li><strong>7 ondersteunende video's</strong> voor thuis</li>
-              <li>Voor wie meer tijd wil nemen óf meer muzikale mogelijkheden wil onderzoeken</li>
-              <li>Alles uit START, met extra verdieping</li>
-              <li>Werken met 3–4 gekozen muzikale stijlen</li>
-              <li>Meer harmonische kleuren, akkoordprogressies en ritmische variaties</li>
-              <li>Je persoonlijke muzikale smaak en vocabulaire ontwikkelen</li>
-              <li>Gerichte oefeningen voor thuis</li>
-              <li>Een verder uitgewerkte eigen compositie</li>
+              <li><strong>16 persoonlijke lessen van 40 minuten</strong></li>
+              <li><strong>80 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li>Doorlopende ontwikkeling van harmonie, repertoire, improvisatie en eigen werk</li>
             </ul>
-            <a class="btn light" href="#aanmelden">Kies Explore</a>
+            <a class="btn light" href="#aanmelden">Kies Full</a>
           </article>
 
-          <article class="price-card reveal">
-            <span class="tag">Volledig traject</span>
+          <article class="price-card atelier reveal">
+            <span class="tag">Verdieping</span>
             <div class="price">€1.450</div>
             <div class="duration">24 weken</div>
             <h3>Atelier</h3>
+            <p class="package-intro">Het meest complete traject voor een eigen muzikale taal en artistieke verdieping.</p>
             <ul class="features">
-              <li><span><strong>24 lesuren</strong> — 1 uur per week</span></li>
-              <li><strong>2 introductievideo's</strong></li>
-              <li><strong>12 ondersteunende video's</strong> voor thuis</li>
-              <li><strong>Individuele ondersteuning op aanvraag:</strong> korte persoonlijke uitlegvideo's van ongeveer 2 minuten wanneer nodig</li>
-              <li>Alles uit START en EXPLORE, met volledige persoonlijke verdieping</li>
-              <li>Uitgebreid werken met stijlen, ritmes, harmonie en muzikale vorm</li>
-              <li>Leren hoe spanning, beweging en rust in muziek worden opgebouwd</li>
-              <li>Een persoonlijk vocabulaire van akkoorden, patronen en harmonische bewegingen</li>
-              <li>Langere improvisaties leren structureren</li>
-              <li>Een volwaardige eigen eindcompositie ontwikkelen</li>
-              <li>Optioneel: voorbereiding en uitvoering op een podium voor publiek</li>
+              <li><strong>24 persoonlijke lessen van 40 minuten</strong></li>
+              <li><strong>120 korte oefenvideo's</strong> — één video per werkdag (ma–vr)</li>
+              <li>Verdieping in stijl, improvisatie en compositie met ontwikkeling van eigen werk</li>
             </ul>
             <a class="btn light" href="#aanmelden">Kies Atelier</a>
-          </article>
-
-          <article class="price-card annual reveal">
-            <span class="tag">Jaarprogramma · 10% korting</span>
-            <div class="price">€2.175</div>
-            <div class="duration">40 lesweken</div>
-            <h3>Jaarprogramma</h3>
-            <ul class="features">
-              <li><span><strong>40 lesuren</strong> — 1 uur per lesweek</span></li>
-              <li><strong>2 introductievideo's</strong></li>
-              <li><strong>20 ondersteunende video's</strong> voor thuis</li>
-              <li><strong>Individuele ondersteuning op aanvraag:</strong> korte persoonlijke uitlegvideo's van ongeveer 2 minuten wanneer nodig</li>
-              <li>Volledige doorlopende leerlijn in harmonie, ritme, stijlen, improvisatie en compositie</li>
-              <li>Ontwikkeling van een persoonlijk muzikaal vocabulaire en meerdere eigen werken</li>
-              <li>Een volwaardige eindcompositie met persoonlijke voorbereiding</li>
-              <li>Optioneel: uitvoering op een podium voor publiek</li>
-              <li><strong>Betaling:</strong> in één keer of in 10 termijnen van €217,50</li>
-            </ul>
-            <a class="btn dark" href="#aanmelden">Kies Jaarprogramma</a>
-          </article>
-
-          <article class="price-card coaching reveal">
-            <span class="tag">Voor gevorderde uitvoerders</span>
-            <div class="coaching-head">
-              <div>
-                <h3>Performance Coaching</h3>
-                <p>Voor gevorderde pianisten en performers die hun artistieke praktijk, repertoire, podiumwerk of eigen project gericht willen ontwikkelen.</p>
-              </div>
-              <div class="coaching-prices">
-                <div class="coaching-rate">
-                  <strong>€360 / maand</strong>
-                  <span>flexibel · per maand</span>
-                </div>
-                <div class="coaching-rate">
-                  <strong>€300 / maand</strong>
-                  <span>bij een traject vanaf 6 maanden</span>
-                </div>
-              </div>
-            </div>
-            <ul class="features">
-              <li><strong>Wekelijks 1,5 uur persoonlijke coaching</strong></li>
-              <li>Artistieke begeleiding op gevorderd niveau</li>
-              <li>Verdieping van interpretatie, improvisatie, compositie of performance</li>
-              <li>Begeleiding bij het formuleren en realiseren van concrete creatieve doelen</li>
-              <li>Feedback op repertoire, eigen werk, presentaties en artistieke keuzes</li>
-              <li>Strategische ondersteuning bij voorbereiding van optredens, opnames of projecten</li>
-              <li>Traject wordt afgestemd op jouw bestaande niveau, praktijk en ambities</li>
-              <li>Geschikt voor uitvoerders die zelfstandig werken en gerichte verdieping zoeken</li>
-            </ul>
-            <a class="btn light" href="#aanmelden">Kies Performance Coaching</a>
           </article>
         </div>
       </div>
@@ -1047,11 +864,9 @@
                 <label for="package">Traject</label>
                 <select id="package" name="package">
                   <option>Ik wil eerst een proefles</option>
-                  <option>Start — €450 / 8 weken</option>
-                  <option>Explore — €850 / 14 weken</option>
+                  <option>Start — €350 / 8 weken</option>
+                  <option>Full — €850 / 16 weken</option>
                   <option>Atelier — €1.450 / 24 weken</option>
-                  <option>Jaarprogramma — €2.175 / 40 lesweken</option>
-                  <option>Performance Coaching — €360 p/m of €300 p/m vanaf 6 maanden</option>
                   <option>Ik weet het nog niet</option>
                 </select>
               </div>
