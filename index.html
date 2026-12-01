@@ -346,13 +346,27 @@
     }
     .tag{
       align-self:flex-start;
-      padding:7px 11px;
+      display:flex;
+      align-items:center;
+      gap:7px;
+      max-width:100%;
+      padding:7px 10px;
       border:1px solid var(--line);
       border-radius:999px;
-      font-size:.7rem;
+      font-size:.64rem;
       text-transform:uppercase;
-      letter-spacing:.13em;
+      letter-spacing:.10em;
       font-weight:800;
+      white-space:nowrap;
+    }
+    .tag-fund{
+      padding-left:7px;
+      border-left:1px solid var(--line);
+      color:var(--muted);
+      font-size:.58rem;
+      letter-spacing:.04em;
+      text-transform:none;
+      font-weight:750;
     }
     .price{
       font-family:var(--serif);
@@ -527,9 +541,16 @@
         border-radius:22px;
       }
       .tag{
-        padding:5px 9px;
-        font-size:.61rem;
-        letter-spacing:.10em;
+        padding:5px 8px;
+        font-size:.56rem;
+        letter-spacing:.07em;
+        white-space:normal;
+        flex-wrap:wrap;
+        row-gap:3px;
+      }
+      .tag-fund{
+        font-size:.52rem;
+        padding-left:6px;
       }
       .price{
         font-size:3.35rem;
@@ -768,7 +789,7 @@
 
         <div class="pricing">
           <article class="price-card featured reveal">
-            <span class="tag">Proeftraject</span>
+            <span class="tag"><span>Proeftraject</span><span class="tag-fund">voor Jeugdfonds Sport &amp; Cultuur</span></span>
             <div class="price">€450</div>
             <div class="duration">8 weken · 2 maanden</div>
             <h3>Start</h3>
@@ -792,7 +813,7 @@
           </article>
 
           <article class="price-card reveal">
-            <span class="tag">Volledig traject</span>
+            <span class="tag"><span>Volledig traject</span><span class="tag-fund">voor Jeugdfonds Sport &amp; Cultuur</span></span>
             <div class="price">€850</div>
             <div class="duration">16 weken · 4 maanden</div>
             <h3>Full</h3>
@@ -816,7 +837,7 @@
           </article>
 
           <article class="price-card atelier reveal">
-            <span class="tag">Verdieping</span>
+            <span class="tag"><span>Verdieping</span><span class="tag-fund">voor Jeugdfonds Sport &amp; Cultuur</span></span>
             <div class="price">€1.250</div>
             <div class="duration">24 weken · 6 maanden</div>
             <h3>Atelier</h3>
