@@ -447,6 +447,57 @@
     .fact span{font-size:.8rem;color:var(--muted)}
     .school-note{grid-column:1/-1;font-size:.78rem;color:var(--muted);margin-top:4px}
 
+    .monthly-support{
+      padding:0 0 110px;
+    }
+    .monthly-support-card{
+      display:grid;
+      grid-template-columns:1fr auto;
+      gap:40px;
+      align-items:center;
+      padding:34px 40px;
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+    }
+    .monthly-support-copy{max-width:720px}
+    .monthly-support-copy h3{
+      margin:8px 0 8px;
+      font-size:clamp(2rem,4vw,3.2rem);
+    }
+    .monthly-support-copy p{
+      margin:0;
+      color:var(--muted);
+      max-width:650px;
+      line-height:1.55;
+    }
+    .monthly-support-price{
+      text-align:right;
+      white-space:nowrap;
+    }
+    .monthly-support-price strong{
+      display:block;
+      font-family:var(--serif);
+      font-size:clamp(3.2rem,6vw,5.2rem);
+      line-height:.9;
+      font-weight:400;
+      letter-spacing:-.05em;
+    }
+    .monthly-support-price span{
+      display:block;
+      margin-top:8px;
+      color:var(--muted);
+      font-size:.84rem;
+    }
+    @media (max-width:760px){
+      .monthly-support{padding-bottom:82px}
+      .monthly-support-card{
+        grid-template-columns:1fr;
+        gap:22px;
+        padding:28px 8px;
+      }
+      .monthly-support-price{text-align:left}
+    }
+
     /* ABOUT */
     .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
     .signature{
@@ -908,6 +959,26 @@
       </div>
     </section>
 
+    <!-- MONTHLY SUPPORT -->
+    <section class="monthly-support" id="begeleiding">
+      <div class="wrap">
+        <div class="monthly-support-card reveal">
+          <div class="monthly-support-copy">
+            <div class="eyebrow">Persoonlijke begeleiding</div>
+            <h3>Voor muzikanten &amp; beginners.</h3>
+            <p>
+              Doorlopende individuele begeleiding voor wie gericht wil werken aan muzikale ontwikkeling,
+              repertoire, techniek of creatieve doelen — zonder vast lespakket.
+            </p>
+          </div>
+          <div class="monthly-support-price">
+            <strong>€300</strong>
+            <span>per maand</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section class="section">
       <div class="wrap about-grid">
@@ -965,6 +1036,7 @@
                   <option>Full VIDEO — €850 / 16 weken · 4 maanden</option>
                   <option>Atelier LIVE — €1.250 / 24 weken · 6 maanden</option>
                   <option>Atelier VIDEO — €1.250 / 24 weken · 6 maanden</option>
+                  <option>Persoonlijke begeleiding — €300 per maand</option>
                   <option>Ik weet het nog niet</option>
                 </select>
               </div>
