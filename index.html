@@ -452,23 +452,38 @@
     }
     .monthly-support-card{
       display:grid;
-      grid-template-columns:1fr auto;
-      gap:40px;
+      grid-template-columns:1.15fr .85fr;
+      gap:46px;
       align-items:center;
-      padding:34px 40px;
-      border-top:1px solid var(--line);
-      border-bottom:1px solid var(--line);
+      padding:38px 42px;
+      border:1px solid var(--line);
+      border-radius:28px;
+      background:rgba(255,255,255,.38);
     }
     .monthly-support-copy{max-width:720px}
     .monthly-support-copy h3{
-      margin:8px 0 8px;
+      margin:8px 0 10px;
       font-size:clamp(2rem,4vw,3.2rem);
     }
     .monthly-support-copy p{
       margin:0;
       color:var(--muted);
-      max-width:650px;
+      max-width:680px;
       line-height:1.55;
+    }
+    .course-lengths{
+      display:flex;
+      flex-wrap:wrap;
+      gap:7px;
+      margin-top:18px;
+    }
+    .course-lengths span{
+      padding:7px 10px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:.72rem;
+      font-weight:750;
+      background:rgba(255,255,255,.45);
     }
     .monthly-support-price{
       text-align:right;
@@ -482,18 +497,25 @@
       font-weight:400;
       letter-spacing:-.05em;
     }
-    .monthly-support-price span{
+    .monthly-support-price .per-month{
       display:block;
       margin-top:8px;
       color:var(--muted);
-      font-size:.84rem;
+      font-size:.9rem;
+    }
+    .monthly-support-price .transport{
+      display:block;
+      margin-top:12px;
+      color:var(--muted);
+      font-size:.72rem;
+      white-space:normal;
     }
     @media (max-width:760px){
       .monthly-support{padding-bottom:82px}
       .monthly-support-card{
         grid-template-columns:1fr;
-        gap:22px;
-        padding:28px 8px;
+        gap:24px;
+        padding:28px 22px;
       }
       .monthly-support-price{text-align:left}
     }
@@ -964,16 +986,25 @@
       <div class="wrap">
         <div class="monthly-support-card reveal">
           <div class="monthly-support-copy">
-            <div class="eyebrow">Persoonlijke begeleiding</div>
-            <h3>Voor muzikanten &amp; beginners.</h3>
+            <div class="eyebrow">Flexibele trajecten</div>
+            <h3>Voor muzikanten én voor wie nog nooit heeft gespeeld.</h3>
             <p>
-              Doorlopende individuele begeleiding voor wie gericht wil werken aan muzikale ontwikkeling,
-              repertoire, techniek of creatieve doelen — zonder vast lespakket.
+              Kies een traject van 1, 2, 3, 4 maanden of langer. De inhoud wordt afgestemd op jouw niveau,
+              tempo en doel — van een eerste kennismaking met piano tot gerichte begeleiding van repertoire,
+              techniek, improvisatie, compositie of een creatief project.
             </p>
+            <div class="course-lengths" aria-label="Mogelijke looptijden">
+              <span>1 maand</span>
+              <span>2 maanden</span>
+              <span>3 maanden</span>
+              <span>4 maanden</span>
+              <span>of langer</span>
+            </div>
           </div>
           <div class="monthly-support-price">
             <strong>€300</strong>
-            <span>per maand</span>
+            <span class="per-month">vaste prijs · per maand</span>
+            <span class="transport">Exclusief eventuele reiskosten.</span>
           </div>
         </div>
       </div>
@@ -1036,7 +1067,7 @@
                   <option>Full VIDEO — €850 / 16 weken · 4 maanden</option>
                   <option>Atelier LIVE — €1.250 / 24 weken · 6 maanden</option>
                   <option>Atelier VIDEO — €1.250 / 24 weken · 6 maanden</option>
-                  <option>Persoonlijke begeleiding — €300 per maand</option>
+                  <option>Flexibel traject — €300 per maand (excl. reiskosten)</option>
                   <option>Ik weet het nog niet</option>
                 </select>
               </div>
