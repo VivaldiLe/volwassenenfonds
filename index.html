@@ -375,6 +375,45 @@
     }
     .features li:before{content:"↗";color:var(--ink)}
     .features li.video-line{white-space:nowrap;font-size:.82rem;letter-spacing:-.015em}
+    .format-choice{
+      display:grid;
+      gap:10px;
+      margin:2px 0 18px;
+    }
+    .format-box{
+      padding:13px 14px;
+      border:1px solid var(--line);
+      border-radius:16px;
+      background:rgba(255,255,255,.42);
+    }
+    .format-box.video{
+      background:rgba(238,243,247,.48);
+    }
+    .format-title{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      margin-bottom:6px;
+      font-size:.72rem;
+      font-weight:850;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .format-title span{
+      color:var(--muted);
+      font-size:.68rem;
+      font-weight:700;
+      letter-spacing:.02em;
+      text-transform:none;
+    }
+    .format-box p{
+      margin:0;
+      color:var(--muted);
+      font-size:.82rem;
+      line-height:1.38;
+    }
+    .format-box p + p{margin-top:4px}
     .price-card .btn{margin-top:auto;align-self:flex-start}
 
     /* SCHOOL */
@@ -515,6 +554,8 @@
         line-height:1.32;
       }
       .features li.video-line{white-space:normal;font-size:.8rem}
+      .format-box{padding:11px 12px}
+      .format-box p{font-size:.78rem}
       .features li:before{
         font-size:.78rem;
       }
@@ -721,7 +762,7 @@
             <h2>Kies je tempo.</h2>
           </div>
           <p class="body-lg reveal">
-            Elk traject combineert persoonlijke lessen van 40 minuten met korte oefenvideo's voor regelmatige praktijk thuis.
+            Kies binnen elk traject tussen LIVE begeleiding en een volledig VIDEO-traject. In beide formats ontvang je korte oefenvideo's van maandag t/m vrijdag.
           </p>
         </div>
 
@@ -732,9 +773,19 @@
             <div class="duration">8 weken · 2 maanden</div>
             <h3>Start</h3>
             <p class="package-intro">Een compacte kennismaking met de Neuro Piano-methode.</p>
+            <div class="format-choice">
+              <div class="format-box live">
+                <div class="format-title">LIVE <span>persoonlijke begeleiding</span></div>
+                <p><strong>6 persoonlijke lessen van 40 minuten</strong></p>
+                <p><strong>40 korte online video's · ma–vr</strong></p>
+              </div>
+              <div class="format-box video">
+                <div class="format-title">VIDEO <span>zelfstandig traject</span></div>
+                <p><strong>2 persoonlijke lessen van 40 minuten</strong> — eerste + laatste</p>
+                <p><strong>6 volledige theorievideo-lessen</strong> + 40 korte video's · ma–vr</p>
+              </div>
+            </div>
             <ul class="features">
-              <li><strong>6 persoonlijke lessen van 40 minuten</strong></li>
-              <li class="video-line"><strong>40 korte online video's · ma–vr</strong></li>
               <li>Focus op techniek, harmonie, improvisatie en jouw eigen muzikale smaak</li>
             </ul>
             <a class="btn dark" href="#aanmelden">Kies Start</a>
@@ -746,9 +797,19 @@
             <div class="duration">16 weken · 4 maanden</div>
             <h3>Full</h3>
             <p class="package-intro">Voor structurele ontwikkeling met intensieve persoonlijke begeleiding.</p>
+            <div class="format-choice">
+              <div class="format-box live">
+                <div class="format-title">LIVE <span>persoonlijke begeleiding</span></div>
+                <p><strong>16 persoonlijke lessen van 40 minuten</strong></p>
+                <p><strong>80 korte online video's · ma–vr</strong></p>
+              </div>
+              <div class="format-box video">
+                <div class="format-title">VIDEO <span>zelfstandig traject</span></div>
+                <p><strong>2 persoonlijke lessen van 40 minuten</strong> — eerste + laatste</p>
+                <p><strong>14 volledige theorievideo-lessen</strong> + 80 korte video's · ma–vr</p>
+              </div>
+            </div>
             <ul class="features">
-              <li><strong>16 persoonlijke lessen van 40 minuten</strong></li>
-              <li class="video-line"><strong>80 korte online video's · ma–vr</strong></li>
               <li>Doorlopende ontwikkeling van harmonie, repertoire, improvisatie en eigen werk</li>
             </ul>
             <a class="btn light" href="#aanmelden">Kies Full</a>
@@ -760,9 +821,19 @@
             <div class="duration">24 weken · 6 maanden</div>
             <h3>Atelier</h3>
             <p class="package-intro">Het meest complete traject voor een eigen muzikale taal en artistieke verdieping.</p>
+            <div class="format-choice">
+              <div class="format-box live">
+                <div class="format-title">LIVE <span>persoonlijke begeleiding</span></div>
+                <p><strong>24 persoonlijke lessen van 40 minuten</strong></p>
+                <p><strong>120 korte online video's · ma–vr</strong></p>
+              </div>
+              <div class="format-box video">
+                <div class="format-title">VIDEO <span>zelfstandig traject</span></div>
+                <p><strong>2 persoonlijke lessen van 40 minuten</strong> — eerste + laatste</p>
+                <p><strong>22 volledige theorievideo-lessen</strong> + 120 korte video's · ma–vr</p>
+              </div>
+            </div>
             <ul class="features">
-              <li><strong>24 persoonlijke lessen van 40 minuten</strong></li>
-              <li class="video-line"><strong>120 korte online video's · ma–vr</strong></li>
               <li>Verdieping in stijl, improvisatie en compositie met ontwikkeling van eigen werk</li>
             </ul>
             <a class="btn light" href="#aanmelden">Kies Atelier</a>
@@ -867,9 +938,12 @@
                 <label for="package">Traject</label>
                 <select id="package" name="package">
                   <option>Ik wil eerst een proefles</option>
-                  <option>Start — €350 / 8 weken · 2 maanden</option>
-                  <option>Full — €850 / 16 weken · 4 maanden</option>
-                  <option>Atelier — €1.450 / 24 weken · 6 maanden</option>
+                  <option>Start LIVE — €350 / 8 weken · 2 maanden</option>
+                  <option>Start VIDEO — €350 / 8 weken · 2 maanden</option>
+                  <option>Full LIVE — €850 / 16 weken · 4 maanden</option>
+                  <option>Full VIDEO — €850 / 16 weken · 4 maanden</option>
+                  <option>Atelier LIVE — €1.450 / 24 weken · 6 maanden</option>
+                  <option>Atelier VIDEO — €1.450 / 24 weken · 6 maanden</option>
                   <option>Ik weet het nog niet</option>
                 </select>
               </div>
